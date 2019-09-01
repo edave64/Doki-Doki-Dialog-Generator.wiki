@@ -1,2 +1,2 @@
 * [Help](help)
-  * [Quick Start](help/Quick_Start)
+  * [Quick Start](help_Quick_Start)
