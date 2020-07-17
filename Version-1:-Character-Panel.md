@@ -2,7 +2,7 @@
 
 # The character panel
 
-![The character panel](character.png 'The character panel')
+![The character panel](https://raw.githubusercontent.com/edave64/Doki-Doki-Dialog-Generator/release-1.0/docs/panels/character.png 'The character panel')
 
 This panel allows you manipulate characters that have already been [added to scene](./Version-1:-Add-Panel). The panel is shown once a character is [selected](./Version-1:-Selection).
 
@@ -52,7 +52,7 @@ The combo box in the middle of the arrow buttons allows you to directly select t
 
 ### Freely moving
 
-![The free move section](character_position.png 'The free move section')
+![The free move section](https://raw.githubusercontent.com/edave64/Doki-Doki-Dialog-Generator/release-1.0/docs/panels/character_position.png 'The free move section')
 
 In this mode, you can freely decide the position of the character.
 
