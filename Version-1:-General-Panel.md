@@ -34,7 +34,7 @@ Enables or disables the textbox completely.
 
 Shows a corrupt textbox. Comparison:
 
-![Corrupt textbox on the bottom](general_corrupt.png 'Corrupt textbox on the bottom')
+![Corrupt textbox on the bottom](https://raw.githubusercontent.com/edave64/Doki-Doki-Dialog-Generator/release-1.0/docs/panels/general_corrupt.png 'Corrupt textbox on the bottom')
 
 ### Person talking
 
@@ -64,4 +64,4 @@ This is the text that is shown inside the textbox. Keep in mind that the game us
 
 To use the edited text style from the game, write the text in brackets, like this: `["Text"]`
 
-![Edited dialog](https://raw.githubusercontent.com/edave64/Doki-Doki-Dialog-Generator/release-1.0/docs/panels/general_corrupt.png 'Edited dialog')
+![Edited dialog](https://raw.githubusercontent.com/edave64/Doki-Doki-Dialog-Generator/release-1.0/docs/panels/general_dialog_edited.png 'Edited dialog')
