@@ -2,7 +2,7 @@
 
 # The add character panel
 
-![The add character panel](add.png 'The add character panel')
+![The add character panel](https://raw.githubusercontent.com/edave64/Doki-Doki-Dialog-Generator/release-1.0/docs/panels/add.png 'The add character panel')
 
 This panel allows you to add new characters and sprites to the scene.
 
