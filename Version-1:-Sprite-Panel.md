@@ -8,7 +8,7 @@ Objects (characters and sprites) can be selected by clicking on them in the prev
 
 When an object is selected, the [toolbox](./Version-1:-Toolbox) shows you options for the selected object.
 
-![The character panel](https://raw.githubusercontent.com/edave64/Doki-Doki-Dialog-Generator/master/docs/panels/character.png 'The character panel')
+![The character panel](https://raw.githubusercontent.com/edave64/Doki-Doki-Dialog-Generator/release-1.0/docs/panels/character.png 'The character panel')
 
 If a character is selected, the [character panel](./Version-1:-Character-Panel) is shown. If a sprite is selected, the [sprite panel](./Version-1:-Sprite-Panel) is shown.
 
