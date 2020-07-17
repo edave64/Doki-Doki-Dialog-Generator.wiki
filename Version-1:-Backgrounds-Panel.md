@@ -2,7 +2,7 @@
 
 # The Backgrounds panel
 
-![The Backgrounds panel](backgrounds.png 'The Backgrounds panel')
+![The Backgrounds panel](https://raw.githubusercontent.com/edave64/Doki-Doki-Dialog-Generator/release-1.0/docs/panels/backgrounds.png 'The Backgrounds panel')
 
 This panel allow you to select the background for the scene. In the settings fields you can configure the currently selected background. The buttons to the right of it let you select the background.
 
@@ -18,7 +18,7 @@ If this is checked the background will be flipped horizontally.
 
 Some backgrounds (mostly the CGs) have multiple variants. With the "<" buttons ">", you can switch between them.
 
-<img align="right" src="backgrounds_color.png">
+<img align="right" src="https://raw.githubusercontent.com/edave64/Doki-Doki-Dialog-Generator/release-1.0/docs/panels/backgrounds_color.png">
 
 ### Color
 
