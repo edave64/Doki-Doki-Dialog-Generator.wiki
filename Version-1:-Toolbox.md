@@ -2,17 +2,17 @@
 
 # Toolbox
 
-<img align="right" src="vertical.png" title="The toolbox in vertical mode" alt="Vertical toolbox">
+<img align="right" src="https://raw.githubusercontent.com/edave64/Doki-Doki-Dialog-Generator/release-1.0/docs/vertical.png" title="The toolbox in vertical mode" alt="Vertical toolbox">
 
 The toolbox is the primary way to interact with the generator.
 
 It's location is based on the size of your screen. It can either be on the right or bottom, depending on where ever it will waste the least screen space.
 
-![Horizontal panel](horizontal.png 'The panel in horizontal mode')
+![Horizontal panel](https://raw.githubusercontent.com/edave64/Doki-Doki-Dialog-Generator/release-1.0/docs/horizontal.png 'The panel in horizontal mode')
 
 ## Parts
 
-![Parts](toolbox_parts.png 'The panel in horizontal mode')
+![Parts](https://raw.githubusercontent.com/edave64/Doki-Doki-Dialog-Generator/release-1.0/docs/toolbox_parts.png 'The panel in horizontal mode')
 
 ### The toolbar
 
