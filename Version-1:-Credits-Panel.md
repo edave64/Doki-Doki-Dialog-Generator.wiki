@@ -2,6 +2,6 @@
 
 # The credits panel
 
-![The credits panel](credits.png 'The credits panel')
+![The credits panel](https://raw.githubusercontent.com/edave64/Doki-Doki-Dialog-Generator/release-1.0/docs/panels/credits.png 'The credits panel')
 
 This lists the credits of the program and all used assets. Nothing more to it.
