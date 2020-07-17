@@ -2,7 +2,7 @@
 
 # The General panel
 
-![The General panel](general.png 'The General panel')
+![The General panel](https://raw.githubusercontent.com/edave64/Doki-Doki-Dialog-Generator/release-1.0/docs/panels/general.png 'The General panel')
 
 This panel allows you to configure the generator, the textbox, and contains features that just didn't fit anywhere else.
 
@@ -48,20 +48,20 @@ If you want to display another name in the namebox, you can enter it here. If yo
 
 The controls are the buttons `History`, `Skip`, `Auto`, `Save`, `Load` and `Settings` at the bottom of the textbox. This option determines if they are rendered at all. Comparison:
 
-![Hidden controls at the bottom](general_controls_visible.png 'Hidden controls at the bottom')
+![Hidden controls at the bottom](https://raw.githubusercontent.com/edave64/Doki-Doki-Dialog-Generator/release-1.0/docs/panels/general_controls_visible.png 'Hidden controls at the bottom')
 
 ### Able to skip
 
 Displays the `Skip` textbox control as enabled. (Of course, either way, I has no real impact in the generator and is purely cosmetic)
 
-![Not able to skip at the bottom](general_controls_skip.png 'Not able to skip at the bottom')
+![Not able to skip at the bottom](https://raw.githubusercontent.com/edave64/Doki-Doki-Dialog-Generator/release-1.0/docs/panels/general_controls_skip.png 'Not able to skip at the bottom')
 
 ### Dialog
 
 This is the text that is shown inside the textbox. Keep in mind that the game usually shows quotes around dialog that is not happening internally. DDDG does **not** automate this!
 
-![Dialog](general_dialog.png 'Dialog')
+![Dialog](https://raw.githubusercontent.com/edave64/Doki-Doki-Dialog-Generator/release-1.0/docs/panels/general_dialog.png 'Dialog')
 
 To use the edited text style from the game, write the text in brackets, like this: `["Text"]`
 
-![Edited dialog](general_dialog_edited.png 'Edited dialog')
+![Edited dialog](https://raw.githubusercontent.com/edave64/Doki-Doki-Dialog-Generator/release-1.0/docs/panels/general_corrupt.png 'Edited dialog')
