@@ -1,1 +1,1 @@
-- [Version 1 Help](v1/)
+- [Version 1 Help](docs/v1/)
