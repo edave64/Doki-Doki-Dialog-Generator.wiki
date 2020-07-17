@@ -1,2 +1,2 @@
-* [Help](help)
+* [Docs](docs)
   * [Quick Start](Quick-Start)
