@@ -1,3 +1,3 @@
-- [Version 1 Documentation](docs_v1)
-- [Version 1.5 Documentation](docs_v15)
-- [Version 2 Documentation](docs_v2)
+- [Version 1 Documentation](Version 1: Dokumentation)
+- [Version 1.5 Documentation](Version 1.5: Dokumentation)
+- [Version 2 Documentation](Version 1: Dokumentation)
