@@ -18,10 +18,10 @@ It's location is based on the size of your screen. It can either be on the right
 
 The toolbar contains 4 buttons:
 
-- ![Add button](https://user-images.githubusercontent.com/361185/87855457-d0574600-c918-11ea-8744-a452e3fe8a43.png) (Add): this opens the [Add character panel](./Version-1.5:-Add-Panel)
-- ![Backgrounds button](https://user-images.githubusercontent.com/361185/87855475-e1a05280-c918-11ea-846d-5cd9f232753d.png) (Background): this opens the [Backgrounds panel](./Version-1.5:-Backgrounds-Panel)
-- 'C' (Credits): Exactly what it sounds like. Lists the credits for the tool and all assets.
-- 'D' (Download): Creates the final render and downloads it.
+- ![Add button](https://user-images.githubusercontent.com/361185/87855457-d0574600-c918-11ea-8744-a452e3fe8a43.png): this opens the [Add character panel](./Version-1.5:-Add-Panel)
+- ![Backgrounds button](https://user-images.githubusercontent.com/361185/87855475-e1a05280-c918-11ea-846d-5cd9f232753d.png): this opens the [Backgrounds panel](./Version-1.5:-Backgrounds-Panel)
+- ![Help and credits button](https://user-images.githubusercontent.com/361185/87855527-3b088180-c919-11ea-88d6-3575de4e5bfb.png): Exactly what it sounds like. Lists the credits for the tool and all assets.
+- ![Download button](https://user-images.githubusercontent.com/361185/87855557-7e62f000-c919-11ea-8c83-077c06ed96bb.png): Creates the final render and downloads it.
 
 Since clicking on 'A', 'B' or 'C' opens other panels, they forcefully clear the current [selection](./Version-1.5:-Selection).
 
