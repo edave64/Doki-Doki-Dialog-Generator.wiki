@@ -98,3 +98,27 @@ Displays the `Skip` textbox control as enabled. (Of course, either way, I has no
 ### Continue arrow?
 
 Shows the little white arrow in the corner of the textbox.
+
+### Color
+
+Select the background color of the textbox. Only available if "Style" is set to "Custom".
+
+### Namebox width
+
+Sets the width of the namebox. Only available if "Style" is set to "Custom".
+
+### Derive other colors
+
+If active, the colors of the controls, the namebox and the text stroke in the namebox is derived from the textbox background color.
+
+### Controls Color
+
+Sets the color of the "History Skip Auto Save Load Settings" controls at the bottom of the textbox. Only available if "Derive other colors" is inactive.
+
+### Namebox Color
+
+Sets the background color of the namebox. Only available if "Derive other colors" is inactive.
+
+### Namebox text stroke
+
+Sets the outline color of the text in the namebox. Only available if "Derive other colors" is inactive.
