@@ -22,8 +22,8 @@ The toolbar contains 8 buttons, 4 on the left and 4 on the right:
 - ![Backgrounds button](https://user-images.githubusercontent.com/361185/87855475-e1a05280-c918-11ea-846d-5cd9f232753d.png) Opens the [Backgrounds tool](./Version-2:-Backgrounds-Tool)
 - ![Panels button](https://user-images.githubusercontent.com/361185/87855488-f2e95f00-c918-11ea-8d27-a00cfce5c678.png) Opens the [Panels tool](./Version-2:-Panels-Tool)
 - ![Settings button](https://user-images.githubusercontent.com/361185/87855505-17453b80-c919-11ea-865c-1bbb27ea0aa3.png) Opens the [Settings tool](./Version-2:-Settings-Tool)
-- ![Help and credits button](https://user-images.githubusercontent.com/361185/87855533-4a87ca80-c919-11ea-9e69-119d0dde353f.png) Opens the [Help and Credits tool](./Version-2:-Help-and-Credits).
 - ![Pack button](https://user-images.githubusercontent.com/361185/87855527-3b088180-c919-11ea-88d6-3575de4e5bfb.png) Opens the [Content Pack list](./Version-2:-Content-Pack-list).
+- ![Help and credits button](https://user-images.githubusercontent.com/361185/87855533-4a87ca80-c919-11ea-9e69-119d0dde353f.png) Opens the [Help and Credits tool](./Version-2:-Help-and-Credits).
 - ![Reshow button](https://user-images.githubusercontent.com/361185/87855542-61c6b800-c919-11ea-9df5-51bdb5908bb6.png) Temporarily shows the last downloaded image. Any interaction with the scene will show the current scene again.
 - ![Download button](https://user-images.githubusercontent.com/361185/87855557-7e62f000-c919-11ea-8c83-077c06ed96bb.png) Creates the final render and downloads it.
 
