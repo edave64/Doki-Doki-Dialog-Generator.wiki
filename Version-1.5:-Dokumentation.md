@@ -1,0 +1,17 @@
+# Doki Doki Dialog Generator Help
+
+- [Quick start](./Version-1.5:-Quick-Start)
+- [The toolbox](./Version-1.5:-Toolbox)
+  - [General panel](./Version-1.5:-General-Panel)
+  - [Add character panel](./Version-1.5:-Add-Panel)
+  - [Backgrounds panel](./Version-1.5:-Backgrounds-Panel)
+  - [Credits panel](./Version-1.5:-Credits-Panel)
+  - [Sprite panel](./Version-1.5:-Sprite-Panel)
+  - [Character panel](./Version-1.5:-Character-Panel)
+- [Selection](./Version-1.5:-Selection)
+- [Desktop version exclusives](./Version-1.5:-Desktop)
+  - [Custom download folder](./Version-1.5:-Download-Directory)
+  - [Custom Backgrounds](./Version-1.5:-Custom-Backgrounds)
+  - [Custom Characters](./Version-1.5:-Custom-Character)
+    - [Simple Characters](./Version-1.5:-Simple-custom-characters)
+    - [JSON Format](./Version-1.5:-JSON-Format)
