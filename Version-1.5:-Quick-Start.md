@@ -1,4 +1,4 @@
-[Help](./Version-1:-Dokumentation) / Quick start
+[Help](./Version-1.5:-Dokumentation) / Quick start
 
 # Quick start
 
