@@ -27,9 +27,18 @@ Some backgrounds (mostly the CGs) have multiple variants. With the "<" buttons "
 <img align="right" src="https://user-images.githubusercontent.com/361185/87855144-8a997e00-c916-11ea-95c3-33daefa5e93b.png">
 
 ### Color
-
 This option is only shown when the "Static color" background was chosen. Click on the button to open the [Color tool](./Version-2:-Color-Tool). The chosen color will be used as the background.<br style="clear:both" />
 
 ## Transparency
-
 Transparency in backgrounds is represented by a checkerboard pattern in the preview. This will **not** be present in final download!
+
+## Upload
+Opens a file picker dialog to select one or more backgrounds to add from your local storage.
+
+## Add by URL
+This opens a dialog where you can enter the URL of a file hosted somewhere online to use as a background.
+
+NOTE: This requires the "access-control-allow-origin" setting of the server to allow the generator to use them. Some hosting services might have a problem with that, but sites like imgur.com are working fine.
+
+## Search in content packs
+Opens the [Content Pack list](./Version-2:-Content-Pack-list) with all available background content packs.
