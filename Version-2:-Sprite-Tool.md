@@ -4,7 +4,7 @@
 
 ![The sprite tool](https://user-images.githubusercontent.com/361185/88236153-a4232880-cc7c-11ea-84f4-d824a4d02eec.png 'The sprite tool')
 
-This panel allows you manipulate sprites that have already been [added to scene](./Version-1.5:-Add-Panel). The panel is shown once a sprite is [selected](./Version-2:-Selection).
+This panel allows you manipulate sprites that have already been [added to scene](./Version-2:-Add-Tool). The panel is shown once a sprite is [selected](./Version-2:-Selection).
 
 ## Position/Size
 
