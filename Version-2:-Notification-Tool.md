@@ -54,6 +54,10 @@ A value from 0 (fully transparent) to 100 (fully opaque).
 
 Flips the notification horizontally.
 
+## Show backdrop
+
+Whitens everything behind the notification.
+
 ## Delete
 
 Deletes the notification.
