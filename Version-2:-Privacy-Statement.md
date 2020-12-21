@@ -1,5 +1,3 @@
-# Privacy
-
 No data is ever send by us to external servers. The only things that leave this device are:
 
 * Your IP address
