@@ -1,8 +1,8 @@
-[Help](./Version-2:-Dokumentation) / [Toolbox](./Version-2:-Toolbox) / Backgrounds panel
+[Help](./Version-2:-Dokumentation) / [Toolbox](./Version-2:-Toolbox) / Backgrounds tool
 
-# The Backgrounds panel
+# The Backgrounds tool
 
-![The Backgrounds panel](https://user-images.githubusercontent.com/361185/87855070-2bd40480-c916-11ea-9954-274d1259c71e.png 'The Backgrounds panel')
+![The Backgrounds tool](https://user-images.githubusercontent.com/361185/87855070-2bd40480-c916-11ea-9954-274d1259c71e.png 'The Backgrounds tool')
 
 This tool allow you to select the background for the scene. In the settings fields you can configure the currently selected background. The buttons to the right of it let you select the background.
 
