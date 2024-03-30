@@ -88,3 +88,52 @@ true
 false
 ```
 
+# Null
+
+`null` marks an explicitly non-existing value.
+
+# Array
+
+An array is list of values. They start with `[` (opening bracket), end with `]` (closing bracket) and the values are separated using `,` (comma). They can contain any type of other values, even other arrays or objects.
+
+```
+[1, 2, 3]
+["Array", "of", "strings"]
+[  "Whitespace doesn't matter"     ]
+[
+  "Arrays",
+  "can span",
+  "mutliple",
+  "lines" 
+]
+["Mixed types are allowed", 43, null, true]
+```
+
+What kind of values are expected in a given array will be written in the specification. It will say something like "Array of strings".
+
+NOTE: A common mistake is to end an array with a `,`. This is not allowed. The `,` may only be in between the values. (Something that is widely considered to be a misstep of the JSON format, but isn't fixable at this point)
+
+# Objects
+
+Objects are the most complex data type in JSON, and the one the format is named after. It is made up of pairs of keys, which are always strings, and values, which can be of any type, even arrays or other objects. They have an `:` (colon) in between and multiple pairs are separated by `,` (comma)
+
+```
+{
+  "key": "value",
+  "height": 521,
+  "alias": ["KV", "Dictionary"],
+  "coordinates": {
+    "x": 60,
+    "y": 20
+  },
+  "isGood?": true
+}
+```
+
+This allows you to bundle multiple values and give each of them a name (the key), so you can see what the values represent.
+
+Every key is only allowed once per object.
+
+The specification will tell you what keys an object is supposed to have, and what type the value should have. Keys that are not in the specification are not seen as errors, but will be ignored by the program.
+
+NOTE: A common mistake is to end an object with a `,`. This is not allowed. The `,` may only be in between the key-value-pairs. (Something that is widely considered to be a misstep of the JSON format, but isn't fixable at this point)
