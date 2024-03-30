@@ -1,5 +1,3 @@
-- [Version 1 Documentation](./Version-1:-Dokumentation)
-- [Version 1.5 Documentation](./Version-1.5:-Dokumentation)
 - [Version 2 Documentation](./Version-2:-Dokumentation)
   - [Quick start](./Version-2:-Quick-Start)
   - [The toolbox](./Version-2:-Toolbox)
@@ -19,3 +17,5 @@
     - [Text tool](./Version-2:-Text-Tool)
     - [Color tool](./Version-2:-Color-Tool)
   - [Selection](./Version-2:-Selection)
+- [Version 1.5 Documentation](./Version-1.5:-Dokumentation)
+- [Version 1 Documentation](./Version-1:-Dokumentation)
