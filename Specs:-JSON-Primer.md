@@ -1,0 +1,90 @@
+JSON is common format for data exchange and configuration. The name stands for "JavaScript Object Notation", because it was extracted from the JavaScript specification, but you don't need to know JavaScript to use and read it.
+
+JSON is used by many programs and has no relation to the DDDG project. We just use it. We can't make any changes to the format itself and are bound by it's limitations. In this text, whenever the world "character" is used, it refers to a text character, a symbol/letter/number, not a DDDG character.
+
+They are written as plain text files and can be edited with any simple text editor, like Notepad. However, I suggest using a programming editor like [VS Code](https://code.visualstudio.com/). This will highlight the text in different colors to help readability, show you red underlines when you have errors in your file, and, if configured correctly, can even autocomplete what you are trying to type.
+
+Note for people with no programming experience: Aside from whitespace (Any characters that are not printed, like space and line-breaks), which you can basically use wherever and however you like, data formats like JSON are very strict. They will not try to interpret what you have written, they will not guess on your behalf, it will not ignore sections it cannot read. Your text either follows the exact rules and works, or it's broken and will not work at all. A single stray comma can make a file unusable to DDLC. That is why I suggest a programming editor like the above to show you when and where you have errors.
+
+JSON files can contain 4 kinds of values:
+- Objects
+- Arrays
+- Numbers
+- Strings
+- Booleans
+- Null
+
+# Numbers
+
+Numbers are fairly self-explanatory. You know what numbers are. They are used for things like the sizes or positions of something. They are written as plain digits:
+
+```
+1
+20
+301234
+```
+
+Numbers can have decimal parts after a `.` symbol. (Other decimal separators, such as the `,` used in some countries are NOT supported)
+
+```
+1.03
+20.99
+301234.1005069
+```
+
+Numbers can be preceded by a `-` symbol to make a negative number.
+
+```
+-42
+```
+
+For either very large or very small numbers, you can use the [Scientific E notation](https://en.wikipedia.org/wiki/Scientific_notation#E_notation). Any of the previous numbers can be followed by `E` (or `e`) and another (whole, non-decimal) number. The comma in that number is than shifted by the amount after the `E`. You probably won't encounter any of that in an DDDG file, it's just here for completeness.
+
+```
+-42E10 (equivalent to -420000000000)
+42E-10 (0.0000000042)
+```
+
+# Strings
+
+A "string" in computer science describes a sequence of characters. (A "string" of characters) They are used to store text as is and signify that the text is not meant to be read as JSON code.
+
+Strings start and end with `"` (double quotes) and can have any (almost) characters in between.
+
+```
+"This is a text"
+"45"
+"The previous one is not a number. It's still text, as long as it's in double quotes"
+```
+
+Sometimes, you might need to use the symbol `"` in your text. For that, you can precede it by a `\` (backslash) to indicate that the quote does not end the string.
+
+```
+"\"This is a text with quotes\", he said"
+```
+
+The backslash is what is known as an "escape character". It changes how the letter after it is interpreted. The backslash and the character after it together are called an "escape sequence".
+
+If you actually want to use a symbol `\` as part of your text, you need to write `\\`, two backslashes.
+
+```
+"Like this: \\"
+```
+
+A string may also not contain line breaks. Those are instead written as `\n`.
+
+```
+"Line 1\nLine2"
+```
+
+There are also other escape sequences `\b`, `\f`, `\r` and `\u` followed by four numbers, but those are not often used and are out of scope for this document.
+
+# Booleans
+
+A boolean like a switch. It can either be `true` or `false`. They are like on or off. There is no in-between.
+
+```
+true
+false
+```
+
