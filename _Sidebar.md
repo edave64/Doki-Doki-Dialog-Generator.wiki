@@ -2,7 +2,7 @@
   - [JSON Primer](./Specs:-JSON-Primer)
   - [Content Pack Format V1](./Specs:-V1)
   - [Content Pack Format V2](./Specs:-V2)
-  - [repo.json](./Specs:-repo.json)
+  - [Repository Info File](./Specs:-Repository Info File)
 - [Version 2 Documentation](./Version-2:-Dokumentation)
   - [Quick start](./Version-2:-Quick-Start)
   - [The toolbox](./Version-2:-Toolbox)
