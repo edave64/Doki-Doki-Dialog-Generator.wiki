@@ -1,4 +1,4 @@
-JSON is common format for data exchange and configuration. The name stands for "JavaScript Object Notation", because it was extracted from the JavaScript specification, but you don't need to know JavaScript to use and read it.
+JSON is a common format for data exchange and configuration. The name stands for "JavaScript Object Notation", because it was extracted from the JavaScript specification, but you don't need to know JavaScript to use and read it.
 
 JSON is used by many programs and has no relation to the DDDG project. We just use it. We can't make any changes to the format itself and are bound by it's limitations. In this text, whenever the world "character" is used, it refers to a text character, a symbol/letter/number, not a DDDG character.
 
