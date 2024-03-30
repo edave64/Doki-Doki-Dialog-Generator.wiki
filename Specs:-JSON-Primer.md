@@ -45,6 +45,8 @@ For either very large or very small numbers, you can use the [Scientific E notat
 42E-10 (0.0000000042)
 ```
 
+There is no such thing as thousands separators in json.
+
 # Strings
 
 A "string" in computer science describes a sequence of characters. (A "string" of characters) They are used to store text as is and signify that the text is not meant to be read as JSON code.
@@ -137,3 +139,29 @@ Every key is only allowed once per object.
 The specification will tell you what keys an object is supposed to have, and what type the value should have. Keys that are not in the specification are not seen as errors, but will be ignored by the program.
 
 NOTE: A common mistake is to end an object with a `,`. This is not allowed. The `,` may only be in between the key-value-pairs. (Something that is widely considered to be a misstep of the JSON format, but isn't fixable at this point)
+
+# A json file
+
+The file starts immediately with one single value. This value is called the root. Theoretically it can be of any type, but it is most often an object, sometimes an array, depending on the specification.
+
+# A note on formatting
+
+You might have noticed the indentation with spaces that is done in the examples for arrays and objects. This is entirely optional. Spaces and newlines outside of values mean nothing to JSON and are only used to make the file more readable.
+
+When you have a long array or an object with multiple key-value-pairs, it is generally encouraged to write every value or pair on a separate line, and indent them with spaces. Commonly 2 or 4 spaces are used, sometimes the tab-character (The one you get when you press the "⭾" key on your keyboard). Whichever you pick is not important, but you should pick one and stick with it.
+
+Having your values correctly indented makes it easier to see where a multi-line object/array starts and where it ends.
+
+```
+{
+  "level": 1,
+  "child": {
+    "level": 2,
+    "child": {
+      "level": 3
+    }
+  }
+}
+```
+
+Note that VSCode will help you with indentation automatically. But should it get messed up, you can right click on your text and select "Format document".
