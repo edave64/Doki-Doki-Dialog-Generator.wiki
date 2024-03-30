@@ -4,7 +4,7 @@ JSON is used by many programs and has no relation to the DDDG project. We just u
 
 They are written as plain text files and can be edited with any simple text editor, like Notepad. However, I suggest using a programming editor like [VS Code](https://code.visualstudio.com/). This will highlight the text in different colors to help readability, show you red underlines when you have errors in your file, and, if configured correctly, can even autocomplete what you are trying to type.
 
-Note for people with no programming experience: Aside from whitespace (Any characters that are not printed, like space and line-breaks), which you can basically use wherever and however you like, data formats like JSON are very strict. They will not try to interpret what you have written, they will not guess on your behalf, it will not ignore sections it cannot read. Your text either follows the exact rules and works, or it's broken and will not work at all. A single stray comma can make a file unusable to DDLC. That is why I suggest a programming editor like the above to show you when and where you have errors.
+Note for people with no programming experience: Aside from whitespace (Any characters is not visible, like space and line-breaks), which you can basically use wherever and however you like, data formats like JSON are very strict. They will not try to interpret what you have written, they will not guess on your behalf, it will not ignore sections it cannot read. Your text either follows the exact rules and works, or it's broken and will not work at all. A single stray comma can make a file unusable to DDLC. That is why I suggest a programming editor like the above to show you when and where you have errors.
 
 JSON files can contain 4 kinds of values:
 - Objects
