@@ -36,4 +36,10 @@ The root object of the index.json contains the following key-value-pairs:
 - "heads": The groups of heads a character has. The key is an arbitrary string that is the name of the head group. The value is *either* a [Head group](#head-group) object or just an array of strings that are paths to the head images (relative to the `folder`-property).
 - "poses": An array of [Pose](#pose) objects
 
+## Style
+
+## Head Group
+
+## Pose
+
 # Character table
