@@ -103,9 +103,17 @@ Moves the character to be ahead all other objects.
 
 Objects that are set as "In front?" will always be above objects that aren't, regardless of what you do with the arrow buttons. This is to keep the characters and sprites by default always behind the UI elements.
 
-## Opacity
+## Transform
 
-A value from 0 (fully transparent) to 100 (fully opaque).
+Modifications that modify the positioning and sizing of the character in the scene.
+
+### Flip
+
+Flips the character along the vertical axis.
+
+### Linked with
+
+If the character is linked with another object, the character will move/scale/rotate/skew with that other object. The character can still define its own position and transforms, but these will be applied on top of the one of the object this character is linked to.
 
 ## Close up
 
