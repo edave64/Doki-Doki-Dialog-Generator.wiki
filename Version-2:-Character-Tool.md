@@ -64,7 +64,8 @@ The combo box in the middle of the arrow buttons allows you to directly select t
 
 ### Freely moving
 
-![The free move section](https://user-images.githubusercontent.com/361185/87873319-e91b3680-c9c0-11ea-86a6-71d0cb993704.png 'The free move section')
+<img src="https://github.com/edave64/Doki-Doki-Dialog-Generator/assets/361185/ad699370-8edd-46f7-aa27-6512f4c163f9" align="right" alt="The free move section" />
+
 
 In this mode, you can freely decide the position of the character.
 
@@ -77,18 +78,6 @@ The horizontal position of the character.
 ### Y
 
 The vertical position of the character. Note that the character graphics do not contain the full body and cut off somewhere at the upper legs.
-
-### Width
-
-The width of the character. If "Lock ratio?" is active, the height will be adjusted accordingly.
-
-### Height
-
-The height of the character. If "Lock ratio?" is active, the width will be adjusted accordingly.
-
-### Lock ratio?
-
-Preserve the aspect ratio of the image when changing the width or height. This prevents the character from being stretched or squashed.
 
 ## Layer
 
