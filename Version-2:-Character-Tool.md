@@ -2,7 +2,7 @@
 
 # The character tool
 
-![The character tool](https://user-images.githubusercontent.com/361185/87854938-6f7a3e80-c915-11ea-9801-5670ceffd1bc.png 'The character tool')
+![The character tool](https://github.com/edave64/Doki-Doki-Dialog-Generator/assets/361185/10a57fc1-ace8-42bc-9ac6-29d8fd852a3a)
 
 This panel allows you manipulate characters that have already been [added to scene](./Version-2:-Add-Tool). The panel is shown once a character is [selected](./Version-2:-Selection).
 
@@ -10,9 +10,9 @@ This panel allows you manipulate characters that have already been [added to sce
 
 Here, you can customize the look of the character. For each of these options, the `<` button selects the previous and the `>` the next option. Clicking the button in middle brings you to a list with preview image for each possible selection. For example, for heads, this list could look like this:
 
-![The head selection list](https://user-images.githubusercontent.com/361185/87855021-e8799600-c915-11ea-8a04-6d4515d0d935.png 'The head selection list')
+![The head selection list](https://github.com/edave64/Doki-Doki-Dialog-Generator/assets/361185/99996bb8-3a00-4e49-a627-b26f5489cef2)
 
-Clicking the back button in these lists brings you back to the character panel.
+Clicking the back button in these lists brings you back to the character panel. The part with the gray highlight is the one currently active.
 
 Each of the following options may or may not be visible, depending on context:
 
