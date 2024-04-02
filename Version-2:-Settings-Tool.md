@@ -2,9 +2,25 @@
 
 # The Settings tools
 
-![The Settings tools](https://user-images.githubusercontent.com/361185/87855327-d6005c00-c917-11ea-9aeb-82778394e58e.png 'The Settings tools')
+![The Settings tools](https://github.com/edave64/Doki-Doki-Dialog-Generator/assets/361185/dbbf916a-f65f-440d-9fad-5d60cdc3f6a0)
 
 This tool allows you to configure the generator.
+
+### Allow saving
+
+This allows DDDG to store cookie data on your system. It stores the settings, and keeps track of packs that should automatically load on startup. (This is always active on Desktop, so it's not shown)
+
+### Deny saving
+
+This retracts DDDG's permission to save data. All existing data will be deleted.
+
+### Enter DDLC Plus mode
+
+Restarts the dialog generator in DDLC plus mode, which sets the resolution to 1920x1080 to emulate the look of DDLC plus.
+
+### Enter Classic Mode
+
+Exits DDLC Plus mode and reduces the resolution to 1280x720.
 
 ### Low quality preview
 
@@ -16,4 +32,16 @@ If you have played DDLC, (which you really should before using this editor) you 
 
 If you enable NSFW mode, you will get access to all those assets.
 
-Disabling NSFW mode will immediately remove all NSFW assets from the scene, by falling back to non-NSFW assets.
+Disabling NSFW mode will immediately remove all NSFW assets from all panels, by falling back to non-NSFW assets.
+
+### Enlarge talking objects
+
+This is the default value for all objects whether they should get larger if they are selected as the current speaker of a textbox. This is how the game behaves, but is only a very slight detail in a custom dialogue.
+
+### Fault tolerant text parsing
+
+Formatting in textboxes/poems/etc. follows a very strict syntax. If those syntax rules are broken, "fault tolerant text parsing" tries to make the best of it and continue to show the text. This is generally recommended for beginners. If you are struggling with getting the text parsing to work and want to see the error that causes it to fail, disable this property.
+
+### Theme
+
+DDDG supports a dark and a light theme. By default, it uses your systems set preference. But you can also override it and select one yourself.
