@@ -2,7 +2,7 @@
 
 # The Backgrounds tool
 
-![The Backgrounds tool](https://user-images.githubusercontent.com/361185/87855070-2bd40480-c916-11ea-9954-274d1259c71e.png 'The Backgrounds tool')
+![The Backgrounds Tool](https://github.com/edave64/Doki-Doki-Dialog-Generator/assets/361185/684bf34e-3d08-46d3-bb4b-715409683ea5)
 
 This tool allow you to select the background for the scene. In the settings fields you can configure the currently selected background. The buttons to the right of it let you select the background.
 
@@ -15,7 +15,7 @@ Settings are shared between backgrounds.
 If this is checked the background will be flipped horizontally.
 
 ### Scaling
-Allows you to direct DDDG how to scale the image, if the size doesn't fit. If the image is exatly 1280x720, neither of these do anything
+Allows you to direct DDDG how to scale the image, if the size doesn't fit. If the image is exatly 1280x720, none of these do anything
 
 - None: Leaves the image at its native size, and display it centered on screen.
 - Stretch: Scales the image to exactly 1280x720. This will distort backgrounds with a different aspect ratio
