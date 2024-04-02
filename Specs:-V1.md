@@ -8,6 +8,16 @@ If you are not familiar with the JSON format, read the [JSON Primer](./Specs:-JS
 
 If you are not sure whether a index.json is version 1 or version 2, see if it contains `"version": 2` in the root object. If it does, it's not version 1 ;)
 
+# Base concepts
+
+The words "image" and "sprite" mean the same in this document.
+
+A V1 content pack contains a single character. A character is made up of images of heads and images of the body.
+
+The heads are divided into head groups, which group different head positions, since not all head sprites might fit onto every body sprite. Consider how Monika's head images for when she is looking straight ahead would not fit her body when she is leaning to the side.
+![Broken Monika](https://github.com/edave64/Doki-Doki-Dialog-Generator/assets/361185/fc3ccd51-b0fe-4ff0-8d08-ae7ddee10e08)
+
+
 # Objects
 
 ## Root
@@ -21,7 +31,7 @@ The root object of the index.json contains the following key-value-pairs:
 - "folder": The folder in which the images for this character are located. I suggest setting this to "./" and not to touch it. That will make it so all images are searched for in the same folder as the index.json. If this is set incorrectly DDDG might not find your images.
 - "chibi": The image that is used in the "Add" tool in DDDG to create the character.
 - "styles": An array of [Style](#styles) objects.
-- "heads": An object with an arbitrary text as key and strings with the 
-- "poses"
+- "heads": The groups of heads a character has. The key is an arbitrary string that is the name of the head group. The value is *either* a [Head group](#head-group) object or just an array of strings that are paths to the head images (relative to the `folder`-property).
+- "poses": An array of [Pose](#pose) objects
 
 # Character table
