@@ -1,23 +1,27 @@
 [Help](./Version-2:-Dokumentation) / [Toolbox](./Version-2:-Toolbox) / Add tool
 
-# The Add Tool 
+# ![Add](https://github.com/edave64/Doki-Doki-Dialog-Generator/assets/361185/60e575eb-9784-491d-a392-20864083247b) The Add Tool
 
-![The Add Tool](https://user-images.githubusercontent.com/361185/87854859-0692c680-c915-11ea-9fef-0640543ca00d.png 'The add tool')
+![The Add Tool](https://github.com/edave64/Doki-Doki-Dialog-Generator/assets/361185/9bf25310-dd71-4c88-b13a-bf8b8d8e6880)
 
-This tool allows you to add new elements to the scene. There are 3 types of elements that can be added:
+This tool allows you to add new elements to the scene. There are 3 types of elements that can 
+be added:
 
 ## Characters
 
-![The add panel - character](https://user-images.githubusercontent.com/361185/87854859-0692c680-c915-11ea-9fef-0640543ca00d.png 'The add character panel')
+![The Add Tool - Character](https://github.com/edave64/Doki-Doki-Dialog-Generator/assets/361185/9bf25310-dd71-4c88-b13a-bf8b8d8e6880)
 
 The stickers all represent characters. They are either directly from the game, or the most commonly used fan creations. Clicking on them adds a new character to the scene.
 
 ### Search in content packs
 Opens the [Content Pack list](./Version-2:-Content-Pack-list) with all available character content packs.
 
+### Paste
+Pastes a copy of the last copied object into the scene. (regardless of its type)
+
 ## Sprites
 
-![The add panel - sprites](https://user-images.githubusercontent.com/361185/87854898-40fc6380-c915-11ea-8957-75cc005cb663.png 'The add character panel')
+![The Add Tool - Sprites](https://github.com/edave64/Doki-Doki-Dialog-Generator/assets/361185/014634b8-d37d-4a88-b71a-0ab975c01dc2)
 
 Shows a list of all currently available sprites. This is typically empty, but new sprites can be added manually or from content packs.
 
@@ -34,9 +38,12 @@ NOTE: This requires the "access-control-allow-origin" setting of the server to a
 ### Search in content packs
 Opens the [Content Pack list](./Version-2:-Content-Pack-list) with all available sprite content packs.
 
+### Paste
+Pastes a copy of the last copied object into the scene. (regardless of its type)
+
 ## Ui
 
-![The add panel - ui](https://user-images.githubusercontent.com/361185/87854903-4a85cb80-c915-11ea-9fe0-d12233982b58.png 'The add character panel')
+![The Add Tool - UI](https://github.com/edave64/Doki-Doki-Dialog-Generator/assets/361185/10c06f42-dd70-417d-bed4-99fd62ede5d0)
 
 Allows you to add UI elements from the DDLC game.
 
@@ -54,3 +61,6 @@ Adds a new choice.
 
 ### Console
 Adds a new console.
+
+### Paste
+Pastes a copy of the last copied object into the scene. (regardless of its type)
