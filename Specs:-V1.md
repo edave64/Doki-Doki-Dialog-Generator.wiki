@@ -16,9 +16,11 @@ A V1 content pack contains a single character. A character is made up of images 
 
 The heads are divided into head groups, which group different head positions, since not all head sprites might fit onto every body sprite. [Consider how Monika's head images for when she is looking straight ahead would not fit her body when she is leaning to the side](https://github.com/edave64/Doki-Doki-Dialog-Generator/assets/361185/fc3ccd51-b0fe-4ff0-8d08-ae7ddee10e08).
 
-The body images are grouped into poses. A pose can either be one static image, a collection of images that can be switched between (Variants), or be split into left and right images that are shown at the same time and can be swapped by the user independently of each other. Every pose belongs to a style. In left-right poses every combination of left and right images should seamlessly fit together.
+The body images are grouped into poses. A pose can either be one static image, a collection of images that can be switched between (Variants), or be split into left and right images that are shown at the same time and can be swapped by the user independently of each other. Every pose belongs to a style. In left-right poses every combination of left and right images should seamlessly fit together. Each of the variation of a pose or the left-right images are called a pose part.
 
 A style is a group of poses, generally by outfit. This grouping is not for preventing incompatibilities, but for convenience. It allows users to play around with poses without accidentally changing the outfit. One styles that all dokis have is "uniform", which is the school uniform. Most also have an outfit "casual".
+
+Any style, pose, pose part, head and head group can be marked as NSFW. In DDDG 1.5, these NSFW worked dynamically. They would appear if the NSFW setting is active and would disappear if it was turned of. It however turned out to be lot of code required to make this work. So in DDDG 2, NSFW settings are now only considered when the pack is first loaded. If the NSFW setting is true, these assets will be included, if the setting is off, they will be excluded, but it won't change dynamically.
 
 # Objects
 
@@ -38,8 +40,32 @@ The root object of the index.json contains the following key-value-pairs:
 
 ## Style
 
+- "name"
+- "label"
+- "nsfw"
+
 ## Head Group
 
+- "all": An array of either:
+  - strings that are paths to the head images
+  - [NSFW-able images](#nsfw-able-image) with are paths to the head images.
+- "folder": The folder that the paths in "all" are inside
+- "nsfw"
+
 ## Pose
+
+- "name"
+- "style"
+- "compatibleHeads"
+- "nsfw"
+- Either:
+  - "static":
+  - "variant":
+  - "left" and "right":
+
+## NSFW-able image
+
+- "img"
+- "nsfw"
 
 # Character table
