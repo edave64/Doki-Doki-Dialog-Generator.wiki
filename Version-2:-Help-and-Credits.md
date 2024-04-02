@@ -2,6 +2,6 @@
 
 # The Help and Credits tool
 
-![The Help and Credits tool](https://user-images.githubusercontent.com/361185/87855346-f03a3a00-c917-11ea-8858-c15c4a737d6e.png 'The Help and Credits tool')
+![The Help and Credits tool](https://github.com/edave64/Doki-Doki-Dialog-Generator/assets/361185/3670476c-04eb-4db8-9fdf-ec9b34dc2f8e)
 
 This lists the credits of the program and all used assets, and a link to this documentation. Nothing more to it.
