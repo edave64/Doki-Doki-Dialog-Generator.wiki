@@ -14,9 +14,11 @@ The words "image" and "sprite" mean the same in this document.
 
 A V1 content pack contains a single character. A character is made up of images of heads and images of the body.
 
-The heads are divided into head groups, which group different head positions, since not all head sprites might fit onto every body sprite. Consider how Monika's head images for when she is looking straight ahead would not fit her body when she is leaning to the side.
-![Broken Monika](https://github.com/edave64/Doki-Doki-Dialog-Generator/assets/361185/fc3ccd51-b0fe-4ff0-8d08-ae7ddee10e08)
+The heads are divided into head groups, which group different head positions, since not all head sprites might fit onto every body sprite. [Consider how Monika's head images for when she is looking straight ahead would not fit her body when she is leaning to the side](https://github.com/edave64/Doki-Doki-Dialog-Generator/assets/361185/fc3ccd51-b0fe-4ff0-8d08-ae7ddee10e08).
 
+The body images are grouped into poses. A pose can either be one static image, a collection of images that can be switched between (Variants), or be split into left and right images that are shown at the same time and can be swapped by the user independently of each other. Every pose belongs to a style. In left-right poses every combination of left and right images should seamlessly fit together.
+
+A style is a group of poses, generally by outfit. This grouping is not for preventing incompatibilities, but for convenience. It allows users to play around with poses without accidentally changing the outfit. One styles that all dokis have is "uniform", which is the school uniform. Most also have an outfit "casual".
 
 # Objects
 
