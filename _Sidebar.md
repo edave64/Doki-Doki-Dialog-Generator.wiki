@@ -12,6 +12,7 @@
     - [Panels tool](./Version-2:-Panels-Tool)
     - [Settings tool](./Version-2:-Settings-Tool)
     - [Content Pack list](./Version-2:-Content-Pack-list)
+    - [Common object tools](./Version-2:-Common-Object-Tools)
     - [Character tool](./Version-2:-Character-Tool)
     - [Sprite tool](./Version-2:-Sprite-Tool)
     - [Textbox tool](./Version-2:-Textbox-Tool)
