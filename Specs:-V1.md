@@ -78,6 +78,7 @@ The root object of the index.json contains the following key-value-pairs:
     <th>pose id</th>
     <th>head groups</th>
   </tr>
+  <!-- Monika -->
   <tr>
     <td rowspan="4">Monika</td>
     <td rowspan="4">ddlc.monika</td>
@@ -99,6 +100,7 @@ The root object of the index.json contains the following key-value-pairs:
     <td>glitch</td>
     <td>- N/A -</td>
   </tr>
+  <!-- Sayori-->
   <tr>
     <td rowspan="6">Sayori</td>
     <td rowspan="6">ddlc.sayori</td>
@@ -123,6 +125,32 @@ The root object of the index.json contains the following key-value-pairs:
     <td>old</td>
     <td>old</td>
     <td>- N/A -</td>
+  </tr>
+  <tr>
+    <td>glitch</td>
+    <td>glitch</td>
+    <td>- N/A -</td>
+  </tr>
+  <!-- Natsuki-->
+  <tr>
+    <td rowspan="6">Natsuki</td>
+    <td rowspan="6">ddlc.natsuki</td>
+    <td rowspan="2">uniform</td>
+    <td>normal</td>
+    <td>straight, sideways, turnedAway</td>
+  </tr>
+  <tr>
+    <td>crossed_arms</td>
+    <td>straight, sideways, turnedAway</td>
+  </tr>
+  <tr>
+    <td rowspan="2">casual</td>
+    <td>normal</td>
+    <td>straight, sideways, turnedAway</td>
+  </tr>
+  <tr>
+    <td>crossed_arms</td>
+    <td>straight, sideways, turnedAway</td>
   </tr>
   <tr>
     <td>glitch</td>
