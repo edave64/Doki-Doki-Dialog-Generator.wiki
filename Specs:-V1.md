@@ -133,8 +133,8 @@ The root object of the index.json contains the following key-value-pairs:
   </tr>
   <!-- Natsuki-->
   <tr>
-    <td rowspan="6">Natsuki</td>
-    <td rowspan="6">ddlc.natsuki</td>
+    <td rowspan="5">Natsuki</td>
+    <td rowspan="5">ddlc.natsuki</td>
     <td rowspan="2">uniform</td>
     <td>normal</td>
     <td>straight, sideways, turnedAway</td>
