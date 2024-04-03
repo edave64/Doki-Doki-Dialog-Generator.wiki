@@ -92,11 +92,11 @@ The root object of the index.json contains the following key-value-pairs:
   <tr>
     <td>old</td>
     <td>old</td>
-    <td></td>
+    <td>- N/A -</td>
   </tr>
   <tr>
     <td>glitch</td>
     <td>glitch</td>
-    <td></td>
+    <td>- N/A -</td>
   </tr>
 </table>
