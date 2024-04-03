@@ -69,3 +69,34 @@ The root object of the index.json contains the following key-value-pairs:
 - "nsfw"
 
 # Character table
+
+<table>
+  <tr>
+    <td>Character</td>
+    <td>id</td>
+    <td>style id</td>
+    <td>pose id</td>
+    <td>head groups</td>
+  </tr>
+  <tr>
+    <td rowspan="4">Monika</td>
+    <td rowspan="4">ddlc.monika</td>
+    <td rowspan="2">uniform</td>
+    <td>normal</td>
+    <td>straight</td>
+  </tr>
+  <tr>
+    <td>leaned</td>
+    <td>sideways</td>
+  </tr>
+  <tr>
+    <td>old</td>
+    <td>old</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>glitch</td>
+    <td>glitch</td>
+    <td></td>
+  </tr>
+</table>
