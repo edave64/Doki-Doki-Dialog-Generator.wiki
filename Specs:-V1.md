@@ -72,11 +72,11 @@ The root object of the index.json contains the following key-value-pairs:
 
 <table>
   <tr>
-    <td>Character</td>
-    <td>id</td>
-    <td>style id</td>
-    <td>pose id</td>
-    <td>head groups</td>
+    <th>Character</th>
+    <th>id</th>
+    <th>style id</th>
+    <th>pose id</th>
+    <th>head groups</th>
   </tr>
   <tr>
     <td rowspan="4">Monika</td>
@@ -87,6 +87,36 @@ The root object of the index.json contains the following key-value-pairs:
   </tr>
   <tr>
     <td>leaned</td>
+    <td>sideways</td>
+  </tr>
+  <tr>
+    <td>old</td>
+    <td>old</td>
+    <td>- N/A -</td>
+  </tr>
+  <tr>
+    <td>glitch</td>
+    <td>glitch</td>
+    <td>- N/A -</td>
+  </tr>
+  <tr>
+    <td rowspan="6">Sayori</td>
+    <td rowspan="6">ddlc.sayori</td>
+    <td rowspan="2">uniform</td>
+    <td>normal</td>
+    <td>straight</td>
+  </tr>
+  <tr>
+    <td>sideways</td>
+    <td>sideways</td>
+  </tr>
+  <tr>
+    <td rowspan="2">casual</td>
+    <td>normal</td>
+    <td>straight</td>
+  </tr>
+  <tr>
+    <td>sideways</td>
     <td>sideways</td>
   </tr>
   <tr>
