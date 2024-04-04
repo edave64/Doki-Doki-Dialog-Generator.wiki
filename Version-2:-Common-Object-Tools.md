@@ -12,21 +12,24 @@ Allows you to move and resize the object.<br clear="both" />
 
 These buttons allow you to move the choice ahead or behind other objects.
 
-### &#10515;
-
-Moves the choice to be behind all other objects.
-
-### &#8595;
-
-Moves the choice to be behind the next lower object.
-
-### &#8593;
-
-Moves the choice to be ahead of the next higher object.
-
-### &#10514;
-
-Moves the choice to be ahead all other objects.
+<table>
+<tr>
+<td>&#10515</td>
+<td>Moves the choice to be behind all other objects.</td>
+</tr>
+<tr>
+<td>&#8595</td>
+<td>Moves the choice to be behind the next lower object.</td>
+</tr>
+<tr>
+<td>&#8593</td>
+<td>Moves the choice to be ahead of the next higher object.</td>
+</tr>
+<tr>
+<td>&#10514</td>
+<td>Moves the choice to be ahead all other objects.</td>
+</tr>
+</table>
 
 ### In front?
 
