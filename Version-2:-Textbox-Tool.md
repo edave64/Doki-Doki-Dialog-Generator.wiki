@@ -37,7 +37,7 @@ Automatically inserts line breaks into your text if there is not enough space in
 
 ## Dialog
 
-This is the text that is shown inside the textbox. Keep in mind that the game usually shows quotes around dialog that is not happening internally. DDDG does **not** automate this!
+This is the text that is shown inside the textbox.
 
 ![Dialog](https://raw.githubusercontent.com/edave64/Doki-Doki-Dialog-Generator/release-electron/docs/panels/general_dialog.png 'Dialog')
 
