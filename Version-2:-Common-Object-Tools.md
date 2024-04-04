@@ -30,6 +30,26 @@ Objects that are set as "In front?" will always be above objects that aren't, re
 
 ## Transform
 
+<img src="https://github.com/edave64/Doki-Doki-Dialog-Generator/assets/361185/8947f8c1-4b13-403d-bdd9-d7a4ccb0b32c" alt="The transform fieldset" align="right" />
+
+### Flip
+
+Flips the image across the vertical axis. This does not change the rotation or skewing angle.
+
+### Linked with
+
+### Scale X
+
+### Scale Y
+
+### Skew X
+
+### Skew Y
+
+### Lock scale ratio?
+
+### Close up?
+
 ## Textbox settings
 
 ## Image options
