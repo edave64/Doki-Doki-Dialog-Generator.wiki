@@ -52,7 +52,17 @@ Flips the image across the vertical axis. This does not change the rotation or s
 
 ## Textbox settings
 
-![Bildschirmfoto am 2024-04-04 um 22 46 39](https://github.com/edave64/Doki-Doki-Dialog-Generator/assets/361185/1193d702-1517-4815-8351-3f21d1168d84)
+<img src="https://github.com/edave64/Doki-Doki-Dialog-Generator/assets/361185/1193d702-1517-4815-8351-3f21d1168d84" alt="The Textbox settings fieldset" align="right" />
+
+This fieldset is only visible for named objects. These are options that will be applied if the object is selected as the talking object of a textbox.
+
+### Enlarge when talking
+
+### Own textbox color
+
+### Color
+
+### Namebox width
 
 ## ![Image options button](https://github.com/edave64/Doki-Doki-Dialog-Generator/assets/361185/8f576aa8-92b8-4cd4-a8ea-70b5291903b7) Image options
 
