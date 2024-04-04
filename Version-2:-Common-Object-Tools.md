@@ -2,6 +2,10 @@ These are options that are available for all objects.
 
 ## Position
 
+<img src="https://github.com/edave64/Doki-Doki-Dialog-Generator/assets/361185/38ddb0e2-8fb8-4434-b48a-04a9ad4731ff" alt="The position fieldset" align="right" />
+
+Allows you to move and resize the object.<br clear="both" />
+
 ## Layer
 
 <img src="https://github.com/edave64/Doki-Doki-Dialog-Generator/assets/361185/3652747b-46f0-463b-afc2-a4f25293ea95" alt="The layer fieldset" align="right" />
