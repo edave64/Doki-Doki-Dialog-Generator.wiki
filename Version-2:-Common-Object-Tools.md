@@ -4,7 +4,7 @@ These are options that are available for all objects.
 
 ## Layer
 
-<img src="https://github.com/edave64/Doki-Doki-Dialog-Generator/assets/361185/73e046d5-1df9-4129-aa11-7a47796e5bad" alt="The layer fieldset" align="right" />
+<img src="https://github.com/edave64/Doki-Doki-Dialog-Generator/assets/361185/3652747b-46f0-463b-afc2-a4f25293ea95" alt="The layer fieldset" align="right" />
 
 These buttons allow you to move the choice ahead or behind other objects.
 
