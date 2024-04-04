@@ -54,8 +54,7 @@ Flips the image across the vertical axis. This does not change the rotation or s
 
 ![Bildschirmfoto am 2024-04-04 um 22 46 39](https://github.com/edave64/Doki-Doki-Dialog-Generator/assets/361185/1193d702-1517-4815-8351-3f21d1168d84)
 
-## ![Image options button
-](https://github.com/edave64/Doki-Doki-Dialog-Generator/assets/361185/8f576aa8-92b8-4cd4-a8ea-70b5291903b7) Image options
+## ![Image options button](https://github.com/edave64/Doki-Doki-Dialog-Generator/assets/361185/8f576aa8-92b8-4cd4-a8ea-70b5291903b7) Image options
 
 ## ![Copy button](https://github.com/edave64/Doki-Doki-Dialog-Generator/assets/361185/1e702580-9051-47ac-a046-de85ab073d7a) Copy
 
