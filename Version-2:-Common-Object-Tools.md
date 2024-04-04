@@ -4,6 +4,30 @@ These are options that are available for all objects.
 
 ## Layer
 
+<img src="https://github.com/edave64/Doki-Doki-Dialog-Generator/assets/361185/73e046d5-1df9-4129-aa11-7a47796e5bad" alt="The layer fieldset" align="right" />
+
+These buttons allow you to move the choice ahead or behind other objects.
+
+### &#10515;
+
+Moves the choice to be behind all other objects.
+
+### &#8595;
+
+Moves the choice to be behind the next lower object.
+
+### &#8593;
+
+Moves the choice to be ahead of the next higher object.
+
+### &#10514;
+
+Moves the choice to be ahead all other objects.
+
+### In front?
+
+Objects that are set as "In front?" will always be above objects that aren't, regardless of what you do with the arrow buttons. This is to keep the characters and sprites by default always behind the UI elements.
+
 ## Transform
 
 ## Textbox settings
