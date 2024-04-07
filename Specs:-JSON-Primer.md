@@ -81,7 +81,7 @@ A string may also not contain line breaks. Those are instead written as `\n`.
 
 There are also other escape sequences `\b`, `\f`, `\r` and `\u` followed by four numbers, but those are not often used and are not relevant for this document.
 
-NOTE: Many beginners try to write bare text without quotes into the file and expect JSON to just know that it is text. That is not how JSON works. It only sees a bunch of unexpected characters and throws an error. As stated before JSON will not guess what you wanted to do. Strings have to be in quotes.
+NOTE: Many beginners try to write bare text without quotes into the file and expect JSON to just know that it is text. That is not how JSON works. It only sees a bunch of unexpected characters and throws an error. As stated before, JSON will not guess what you wanted to do. Strings have to be in quotes.
 
 # Booleans
 
