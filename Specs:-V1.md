@@ -40,9 +40,9 @@ The root object of the index.json contains the following key-value-pairs:
 
 ## Style
 
-- "name"
-- "label"
-- "nsfw"
+- "name": A string that is the internal name of the style. The poses will use this string to refer to this style.
+- "label": A string that will be shown in DDDG when hovering over this style in the style-list.
+- "nsfw": A boolean that indicates if this style should be hidden outside of nsfw-mode.
 
 ## Head Group
 
@@ -50,7 +50,7 @@ The root object of the index.json contains the following key-value-pairs:
   - strings that are paths to the head images
   - [NSFW-able images](#nsfw-able-image) with are paths to the head images.
 - "folder": The folder that the paths in "all" are inside
-- "nsfw"
+- "nsfw": A boolean that indicates if all heads of this group should be hidden outside of nsfw-mode.
 
 ## Pose
 
