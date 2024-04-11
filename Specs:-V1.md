@@ -40,7 +40,7 @@ The root object of the index.json contains the following key-value-pairs:
 <tr>
 <td><code>"$schema"</code></td>
 <td>String</td>
-<td> Should always have the value "https://raw.githubusercontent.com/edave64/doki-doki-dialog-generator-pack-format/master/src/v1/schema.json". This contains a machine readable version of this specification and helps your editor with suggestions and detecting errors</td>
+<td>Should always have the value "https://raw.githubusercontent.com/edave64/doki-doki-dialog-generator-pack-format/master/src/v1/schema.json". This contains a machine readable version of this specification and helps your editor with suggestions and detecting errors</td>
 </tr>
 <tr>
 <td><code>"packId"</code></td>
@@ -87,24 +87,96 @@ The root object of the index.json contains the following key-value-pairs:
 
 ## Style
 
-- "name": A string that is the internal name of the style. The poses will use this string to refer to this style.
-- "label": A string that will be shown in DDDG when hovering over this style in the style-list.
-- "nsfw": A boolean that indicates if this style should be hidden outside of nsfw-mode.
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>"name"</code></td>
+<td>String</td>
+<td>The internal name of the style. The poses will use this string to refer to this style</td>
+</tr>
+<tr>
+<td><code>"label"</code></td>
+<td>String</td>
+<td>Text that will be shown in DDDG when hovering over this style in the style-list</td>
+</tr>
+<tr>
+<td><code>"nsfw"</code></td>
+<td>Boolean</td>
+<td>Indicates if this style should be hidden outside of nsfw-mode</td>
+</tr>
+</tbody>
+</table>
 
 ## Head Group
 
-- "all": An array of either:
-  - strings that are paths to the head images
-  - [NSFW-able images](#nsfw-able-image) with are paths to the head images.
-- "folder": The folder that the paths in "all" are inside
-- "nsfw": A boolean that indicates if all heads of this group should be hidden outside of nsfw-mode.
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>"all"</code></td>
+<td>An array of either strings or <a href="#nsfw-able-image">NSFW-able images</a></td>
+<td>The paths to the head images</td>
+</tr>
+<tr>
+<td><code>"folder"</code></td>
+<td>String</td>
+<td>The folder that the paths in <code>"all"</code> are inside</td>
+</tr>
+<tr>
+<td><code>"nsfw"</code></td>
+<td>Boolean</td>
+<td>Indicates if all heads of this group should be hidden outside of nsfw-mode</td>
+</tr>
+</tbody>
+</table>
 
 ## Pose
 
-- "name"
-- "style"
-- "compatibleHeads"
-- "nsfw"
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>"name"</code></td>
+<td>String</td>
+<td></td>
+</tr>
+<tr>
+<td><code>"style"</code></td>
+<td>String</td>
+<td></td>
+</tr>
+<tr>
+<td><code>"compatibleHeads"</code></td>
+<td>Array of strings</td>
+<td></td>
+</tr>
+<tr>
+<td><code>"nsfw"</code></td>
+<td>Boolean</td>
+<td>Indicates if the pose should be hidden outside of nsfw-mode</td>
+</tr>
+</tbody>
+</table>
+
 - Either:
   - "static":
   - "variant":
@@ -112,8 +184,27 @@ The root object of the index.json contains the following key-value-pairs:
 
 ## NSFW-able image
 
-- "img"
-- "nsfw"
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>"img"</code></td>
+<td>String</td>
+<td></td>
+</tr>
+<tr>
+<td><code>"nsfw"</code></td>
+<td>Boolean</td>
+<td>Indicates if the image should be hidden outside of nsfw-mode</td>
+</tr>
+</tbody>
+</table>
 
 # Character table
 
