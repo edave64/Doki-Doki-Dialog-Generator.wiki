@@ -50,7 +50,7 @@ The root object of the index.json contains the following key-value-pairs:
 <tr>
 <td><code>"id"</td>
 <td>String</td>
-<td>The character id. This identifies a character. This can be anything, but only the lowercase letters, numbers, dots, minus and underscores. To extend an existing character, check the [character table](#character-table).</td>
+<td>The character id. This identifies a character. This can be anything, but only the lowercase letters, numbers, dots, minus and underscores. To extend an existing character, check the <a href="#character-table">character table</a>.</td>
 </tr>
 <tr>
 <td><code>"internalId"</code></td>
@@ -75,7 +75,7 @@ The root object of the index.json contains the following key-value-pairs:
 <tr>
 <td><code>"heads"</code></td>
 <td><a href="#head-group">Head group</a> object or an array of strings</td>
-<td>The groups of heads a character has. The key is an arbitrary string that is the name of the head group. If the value is an array, those are paths to the head images (relative to the root `folder`-property). </td>
+<td>The groups of heads a character has. The key is an arbitrary string that is the name of the head group. If the value is an array, those are paths to the head images (relative to the root <code>folder</code>-property). </td>
 </tr>
 <tr>
 <td><code>"poses"</code></td>
