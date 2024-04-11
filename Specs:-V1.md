@@ -297,15 +297,27 @@ The root object of the index.json contains the following key-value-pairs:
   </tr>
   <!-- Yuri -->
   <tr>
-    <td rowspan="5">Yuri</td>
-    <td rowspan="5">ddlc.yuri</td>
-    <td rowspan="2">uniform</td>
+    <td rowspan="8">Yuri</td>
+    <td rowspan="8">ddlc.yuri</td>
+    <td rowspan="5">uniform</td>
     <td>normal</td>
     <td>straight, sideways</td>
   </tr>
   <tr>
     <td>sideways</td>
     <td>straight, sideways</td>
+  </tr>
+  <tr>
+    <td>stabbing</td>
+    <td>- N/A -</td>
+  </tr>
+  <tr>
+    <td>glitching</td>
+    <td>- N/A -</td>
+  </tr>
+  <tr>
+    <td>dragon</td>
+    <td>- N/A -</td>
   </tr>
   <tr>
     <td rowspan="2">casual</td>
@@ -315,11 +327,6 @@ The root object of the index.json contains the following key-value-pairs:
   <tr>
     <td>hairplay_casual</td>
     <td>straight, sideways</td>
-  </tr>
-  <tr>
-    <td>glitch</td>
-    <td>glitch</td>
-    <td>- N/A -</td>
   </tr>
 </table>
 
