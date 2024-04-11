@@ -55,7 +55,7 @@ The root object of the index.json contains the following key-value-pairs:
 <tr>
 <td><code>"internalId"</code></td>
 <td>String</td>
-<td>Don't use this. It's not used anymore. It used to be used to find the chibi, but not any longer. Just use the "chibi" key.</td>
+<td>⚠️ Don't use this. It's not used anymore. It used to be used to find the chibi, but not any longer. Just use the "chibi" key.</td>
 </tr>
 <tr>
 <td><code>"folder"</code></td>
