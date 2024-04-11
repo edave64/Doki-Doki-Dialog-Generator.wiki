@@ -28,15 +28,62 @@ Any style, pose, pose part, head and head group can be marked as NSFW. In DDDG 1
 
 The root object of the index.json contains the following key-value-pairs:
 
-- "$schema": Should always a string with the value "https://raw.githubusercontent.com/edave64/doki-doki-dialog-generator-pack-format/master/src/v1/schema.json". This contains a machine readable version of this specification and helps your editor with suggestions and detecting errors.
-- "packId": The unique identifier of your pack. It is used internally to distinguish packs from each other. It can look however you want, but it should end with ".[Your username]". E.g., packs that I've made all end with ".edave64". That way packs from different authors should never have the same id. It should only contain letter, numbers dots, minus and underscores.
-- "id": The character id. This identifies a character. This can be anything, but only the lowercase letters, numbers, dots, minus and underscores. To extend an existing character, check the [character table](#character-table).
-- "internalId": Don't use this. It's not used anymore. It used to be used to find the chibi, but not any longer. Just use the "chibi" key.
-- "folder": The folder in which the images for this character are located. I suggest setting this to "./" and not to touch it. That will make it so all images are searched for in the same folder as the index.json. If this is set incorrectly DDDG might not find your images.
-- "chibi": The image that is used in the "Add" tool in DDDG to create the character.
-- "styles": An array of [Style](#styles) objects.
-- "heads": The groups of heads a character has. The key is an arbitrary string that is the name of the head group. The value is *either* a [Head group](#head-group) object or just an array of strings that are paths to the head images (relative to the `folder`-property).
-- "poses": An array of [Pose](#pose) objects
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"$schema"</td>
+<td>String</td>
+<td> Should always have the value "https://raw.githubusercontent.com/edave64/doki-doki-dialog-generator-pack-format/master/src/v1/schema.json". This contains a machine readable version of this specification and helps your editor with suggestions and detecting errors</td>
+</tr>
+<tr>
+<td>"packId"</td>
+<td>string</td>
+<td>The unique identifier of your pack. It is used internally to distinguish packs from each other. It can look however you want, but it should end with ".[Your username]". E.g., packs that I've made all end with ".edave64". That way packs from different authors should never have the same id. It should only contain letter, numbers dots, minus and underscores.</td>
+</tr>
+<tr>
+<td>"id"</td>
+<td>string</td>
+<td>The character id. This identifies a character. This can be anything, but only the lowercase letters, numbers, dots, minus and underscores. To extend an existing character, check the [character table](#character-table).</td>
+</tr>
+<tr>
+<td>"internalId"</td>
+<td>string</td>
+<td> Don't use this. It's not used anymore. It used to be used to find the chibi, but not any longer. Just use the "chibi" key. </td>
+</tr>
+<tr>
+<td>"folder"</td>
+<td>string</td>
+<td> The folder in which the images for this character are located. I suggest setting this to "./" and not to touch it. That will make it so all images are searched for in the same folder as the index.json. If this is set incorrectly DDDG might not find your images.</td>
+</tr>
+<tr>
+<td>"chibi"</td>
+<td>string</td>
+<td> The image that is used in the "Add" tool in DDDG to create the character. </td>
+</tr>
+<tr>
+<td>"styles"</td>
+<td>Array of [Style](#styles) objects</td>
+<td>The styles of the character</td>
+</tr>
+<tr>
+<td>"heads"</td>
+<td>[Head group](#head-group) object or an array of strings</td>
+<td>The groups of heads a character has. The key is an arbitrary string that is the name of the head group. If the value is an array, those are paths to the head images (relative to the root `folder`-property). </td>
+</tr>
+<tr>
+<td>"poses"</td>
+<td>Array of [Pose](#pose) objects</td>
+<td>The poses of the character</td>
+</tr>
+</tbody>
+</table>
 
 ## Style
 
