@@ -238,7 +238,7 @@ The root object of the index.json contains the following key-value-pairs:
     <td>glitch</td>
     <td>- N/A -</td>
   </tr>
-  <!-- Sayori-->
+  <!-- Sayori -->
   <tr>
     <td rowspan="6">Sayori</td>
     <td rowspan="6">ddlc.sayori</td>
@@ -252,11 +252,11 @@ The root object of the index.json contains the following key-value-pairs:
   </tr>
   <tr>
     <td rowspan="2">casual</td>
-    <td>normal</td>
+    <td>normal_causal (*⚠️)</td>
     <td>straight</td>
   </tr>
   <tr>
-    <td>sideways</td>
+    <td>crossed_arms_casual</td>
     <td>sideways</td>
   </tr>
   <tr>
@@ -269,7 +269,7 @@ The root object of the index.json contains the following key-value-pairs:
     <td>glitch</td>
     <td>- N/A -</td>
   </tr>
-  <!-- Natsuki-->
+  <!-- Natsuki -->
   <tr>
     <td rowspan="5">Natsuki</td>
     <td rowspan="5">ddlc.natsuki</td>
@@ -283,11 +283,11 @@ The root object of the index.json contains the following key-value-pairs:
   </tr>
   <tr>
     <td rowspan="2">casual</td>
-    <td>normal</td>
+    <td>normal_causal (*⚠️)</td>
     <td>straight, sideways, turnedAway</td>
   </tr>
   <tr>
-    <td>crossed_arms</td>
+    <td>crossed_arms_casual</td>
     <td>straight, sideways, turnedAway</td>
   </tr>
   <tr>
@@ -295,4 +295,32 @@ The root object of the index.json contains the following key-value-pairs:
     <td>glitch</td>
     <td>- N/A -</td>
   </tr>
+  <!-- Yuri -->
+  <tr>
+    <td rowspan="5">Yuri</td>
+    <td rowspan="5">ddlc.yuri</td>
+    <td rowspan="2">uniform</td>
+    <td>normal</td>
+    <td>straight, sideways</td>
+  </tr>
+  <tr>
+    <td>sideways</td>
+    <td>straight, sideways</td>
+  </tr>
+  <tr>
+    <td rowspan="2">casual</td>
+    <td>normal_causal (*⚠️)</td>
+    <td>straight, sideways</td>
+  </tr>
+  <tr>
+    <td>hairplay_casual</td>
+    <td>straight, sideways</td>
+  </tr>
+  <tr>
+    <td>glitch</td>
+    <td>glitch</td>
+    <td>- N/A -</td>
+  </tr>
 </table>
+
+*⚠️: These poses have typos that were made in DDDG 1. Since the whole point is for DDDG 1 files to keep working, these typos are preserved forever.
