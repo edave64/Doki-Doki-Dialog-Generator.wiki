@@ -177,10 +177,73 @@ The root object of the index.json contains the following key-value-pairs:
 </tbody>
 </table>
 
-- Either:
-  - "static":
-  - "variant":
-  - "left" and "right":
+There are three types of poses, and depending on which one you are working with, they have different properties. One pose cannot combine the properties below. (Technically, DDDG2 will accept mixed poses, since its pose system is more powerful, but it will confuse actual DDDG 1. If you need more layers, just use the [V2](./Specs:-V2) format)
+
+Static poses have only one image:
+
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>"static"</code></td>
+<td>String</td>
+<td>The path to the image. There won't be anything about this pose that can be configured.</td>
+</tr>
+</tbody>
+</table>
+
+Variant poses have multiple images:
+
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>"variant"</code></td>
+<td>An array of either strings or <a href="#nsfw-able-image">NSFW-able images</a></td>
+<td>The path to the images of this pose. The user will see a "Variant" selector to switch between images.</td>
+</tr>
+</tbody>
+</table>
+
+Split poses have multiple images for their left and right side. The images will be painted on top
+of each other by DDDG, with the left image first and the right above it. Technically, they don't
+actually have to correspond to the left and right side of the character, but since you can't change
+the name of the selectors in DDDG 1, it would be confusing to use these properties for something
+else.
+
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>"left"</code></td>
+<td>An array of either strings or <a href="#nsfw-able-image">NSFW-able images</a></td>
+<td>The path to the images of this pose. The user will see a "Left" selector to switch between images.</td>
+</tr>
+<tr>
+<td><code>"right"</code></td>
+<td>An array of either strings or <a href="#nsfw-able-image">NSFW-able images</a></td>
+<td>The path to the images of this pose. The user will see a "Right" selector to switch between images.</td>
+</tr>
+</tbody>
+</table>
 
 ## NSFW-able image
 
@@ -196,7 +259,7 @@ The root object of the index.json contains the following key-value-pairs:
 <tr>
 <td><code>"img"</code></td>
 <td>String</td>
-<td></td>
+<td>The path to the image</td>
 </tr>
 <tr>
 <td><code>"nsfw"</code></td>
