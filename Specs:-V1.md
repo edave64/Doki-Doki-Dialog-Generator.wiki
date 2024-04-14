@@ -360,8 +360,8 @@ else.
   </tr>
   <!-- Yuri -->
   <tr>
-    <td rowspan="8">Yuri</td>
-    <td rowspan="8">ddlc.yuri</td>
+    <td rowspan="7">Yuri</td>
+    <td rowspan="7">ddlc.yuri</td>
     <td rowspan="5">uniform</td>
     <td>normal</td>
     <td>straight, sideways</td>
@@ -390,6 +390,45 @@ else.
   <tr>
     <td>hairplay_casual</td>
     <td>straight, sideways</td>
+  </tr>
+  <!-- MC -->
+  <tr>
+    <td rowspan="8">MC</td>
+    <td rowspan="8">ddlc.fan.mc2</td>
+    <td rowspan="2">uniform-yellow</td>
+    <td>normal</td>
+    <td>straight</td>
+  </tr>
+  <tr>
+    <td>crossed_arms</td>
+    <td>straight</td>
+  </tr>
+  <tr>
+    <td rowspan="2">uniform-red</td>
+    <td>normal_red</td>
+    <td>straight_red</td>
+  </tr>
+  <tr>
+    <td>crossed_arms_red</td>
+    <td>straight_red</td>
+  </tr>
+  <tr>
+    <td rowspan="2">casual-yellow</td>
+    <td>casual</td>
+    <td>straight</td>
+  </tr>
+  <tr>
+    <td>crossed_arms_casual</td>
+    <td>straight</td>
+  </tr>
+  <tr>
+    <td rowspan="2">casual-red</td>
+    <td>casual_red</td>
+    <td>straight_red</td>
+  </tr>
+  <tr>
+    <td>casual_crossed_arms_red</td>
+    <td>straight_red</td>
   </tr>
 </table>
 
