@@ -430,6 +430,45 @@ else.
     <td>casual_crossed_arms_red</td>
     <td>straight_red</td>
   </tr>
+  <!-- MC (Chad) -->
+  <tr>
+    <td rowspan="8">MC (Chad)</td>
+    <td rowspan="8">ddlc.fan.mc_chad</td>
+    <td rowspan="2">uniform-yellow</td>
+    <td>normal</td>
+    <td>straight, straight_closed</td>
+  </tr>
+  <tr>
+    <td>youknowihadto</td>
+    <td>straight, straight_closed</td>
+  </tr>
+  <tr>
+    <td rowspan="2">uniform-red</td>
+    <td>normal_red</td>
+    <td>straight_red, straight_closed</td>
+  </tr>
+  <tr>
+    <td>youknowihadto_red</td>
+    <td>straight_red, straight_closed</td>
+  </tr>
+  <tr>
+    <td rowspan="2">casual-yellow</td>
+    <td>normal_casual</td>
+    <td>straight, straight_closed</td>
+  </tr>
+  <tr>
+    <td>youknowihadto_casual</td>
+    <td>straight, straight_closed</td>
+  </tr>
+  <tr>
+    <td rowspan="2">casual-red</td>
+    <td>normal_casual_red</td>
+    <td>straight_red, straight_closed</td>
+  </tr>
+  <tr>
+    <td>youknowihadto_casual_red</td>
+    <td>straight_red, straight_closed</td>
+  </tr>
 </table>
 
 *⚠️: These poses have typos that were made in DDDG 1. Since the whole point is for DDDG 1 files to keep working, these typos are preserved forever.
