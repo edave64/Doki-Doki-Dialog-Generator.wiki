@@ -469,6 +469,117 @@ else.
     <td>youknowihadto_casual_red</td>
     <td>straight_red, straight_closed</td>
   </tr>
+  <!-- FeMC -->
+  <tr>
+    <td rowspan="24">FeMC</td>
+    <td rowspan="24">ddlc.fan.femc</td>
+    <td rowspan="2">uniform-sh-yellow</td>
+    <td>normal</td>
+    <td>straight</td>
+  </tr>
+  <tr>
+    <td>crossed_arms</td>
+    <td>straight</td>
+  </tr>
+  <tr>
+    <td rowspan="2">uniform-lh-yellow</td>
+    <td>normal_long_hair</td>
+    <td>straight_lh</td>
+  </tr>
+  <tr>
+    <td>crossed_arms_long_hair</td>
+    <td>straight_lh</td>
+  </tr>
+  <tr>
+    <td rowspan="2">uniform-sh-hetero</td>
+    <td>normal_hetero</td>
+    <td>straight_hetero</td>
+  </tr>
+  <tr>
+    <td>crossed_arms_hetero</td>
+    <td>straight_hetero</td>
+  </tr>
+  <tr>
+    <td rowspan="2">uniform-lh-hetero</td>
+    <td>normal_long_hair_hetero</td>
+    <td>straight_hetero_lh</td>
+  </tr>
+  <tr>
+    <td>crossed_arms_long_hair_hetero</td>
+    <td>straight_hetero_lh</td>
+  </tr>
+  <tr>
+    <td rowspan="2">uniform_strict-sh-yellow</td>
+    <td>uniform_normal</td>
+    <td>straight</td>
+  </tr>
+  <tr>
+    <td>uniform_crossed_arms</td>
+    <td>straight</td>
+  </tr>
+  <tr>
+    <td rowspan="2">uniform_strict-lh-yellow</td>
+    <td>uniform_normal_long_hair</td>
+    <td>straight_lh</td>
+  </tr>
+  <tr>
+    <td>uniform_crossed_arms_long_hair</td>
+    <td>straight_lh</td>
+  </tr>
+  <tr>
+    <td rowspan="2">uniform_strict-sh-hetero</td>
+    <td>uniform_normal_hetero</td>
+    <td>straight_hetero</td>
+  </tr>
+  <tr>
+    <td>uniform_crossed_arms_hetero</td>
+    <td>straight_hetero</td>
+  </tr>
+  <tr>
+    <td rowspan="2">uniform_strict-lh-hetero</td>
+    <td>uniform_normal_long_hair_hetero</td>
+    <td>straight_hetero_lh</td>
+  </tr>
+  <tr>
+    <td>uniform_crossed_arms_long_hair_hetero</td>
+    <td>straight_hetero_lh</td>
+  </tr>
+  <tr>
+    <td rowspan="2">casual-sh-yellow</td>
+    <td>casual_normal</td>
+    <td>straight</td>
+  </tr>
+  <tr>
+    <td>casual_crossed_arms</td>
+    <td>straight</td>
+  </tr>
+  <tr>
+    <td rowspan="2">casual-lh-yellow</td>
+    <td>casual_normal_long_hair</td>
+    <td>straight_lh</td>
+  </tr>
+  <tr>
+    <td>casual_crossed_arms_long_hair</td>
+    <td>straight_lh</td>
+  </tr>
+  <tr>
+    <td rowspan="2">casual-sh-hetero</td>
+    <td>casual_normal_hetero</td>
+    <td>straight_hetero</td>
+  </tr>
+  <tr>
+    <td>casual_crossed_arms_hetero</td>
+    <td>straight_hetero</td>
+  </tr>
+  <tr>
+    <td rowspan="2">casual-lh-hetero</td>
+    <td>casual_normal_long_hair_hetero</td>
+    <td>straight_hetero_lh</td>
+  </tr>
+  <tr>
+    <td>casual_crossed_arms_long_hair_hetero</td>
+    <td>straight_hetero_lh</td>
+  </tr>
 </table>
 
 *⚠️: These poses have typos that were made in DDDG 1. Since the whole point is for DDDG 1 files to keep working, these typos are preserved forever.
