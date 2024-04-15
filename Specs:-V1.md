@@ -580,6 +580,43 @@ else.
     <td>casual_crossed_arms_long_hair_hetero</td>
     <td>straight_hetero_lh</td>
   </tr>
+  <!-- Amy -->
+  <tr>
+    <td rowspan="8">Amy</td>
+    <td rowspan="8">ddlc.fan.amy2</td>
+    <td rowspan="4">uniform</td>
+    <td>normal</td>
+    <td>straight, straight_broken_glases</td>
+  </tr>
+  <tr>
+    <td>folded_hands_up</td>
+    <td>straight, straight_broken_glases</td>
+  </tr>
+  <tr>
+    <td>folded_hands_down</td>
+    <td>straight, straight_broken_glases</td>
+  </tr>
+  <tr>
+    <td>hands_on_glasses</td>
+    <td>straight</td>
+  </tr>
+  <tr>
+    <td rowspan="4">casual</td>
+    <td>normal-casual</td>
+    <td>straight, straight_broken_glases</td>
+  </tr>
+  <tr>
+    <td>folded_hands_up-casual</td>
+    <td>straight, straight_broken_glases</td>
+  </tr>
+  <tr>
+    <td>folded_hands_down-casual</td>
+    <td>straight, straight_broken_glases</td>
+  </tr>
+  <tr>
+    <td>hands_on_glasses-casual</td>
+    <td>straight</td>
+  </tr>
 </table>
 
 *⚠️: These poses have typos that were made in DDDG 1. Since the whole point is for DDDG 1 files to keep working, these typos are preserved forever.
